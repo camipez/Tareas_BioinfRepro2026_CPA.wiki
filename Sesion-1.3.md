@@ -4,7 +4,7 @@
 
 **URL:** https://bioconductor.org/packages/release/bioc/html/missMethyl.html
 
-**Descripción:** missMethyl es un paquete de Bioconductor para hacer análisis de enriquecimiento funcional (GO y KEGG) a partir de resultados de arrays de metilación de Illumina (450K, EPIC, EPICv2).Lo que hace es que corrige un sesgo propio de los datos, ya que no todos los genes tienen el mismo número de sondas en el array, así que un análisis de enriquecimiento estándar tendería a favorecer genes con más sondas solo por azar. missMethyl ajusta esa probabilidad antes de calcular qué procesos o vías están sobrerrepresentadas entre las sondas o genes que salieron diferencialmente metilados en un análisis previo.
+**Descripción:** missMethyl es un paquete de Bioconductor para hacer análisis de enriquecimiento funcional (GO y KEGG) a partir de resultados de arrays de metilación de Illumina (450K, EPIC, EPICv2). Lo que hace es corregir un sesgo propio de los datos, ya que no todos los genes tienen el mismo número de sondas en el array, así que un análisis de enriquecimiento estándar tendería a favorecer genes con más sondas solo por azar. missMethyl ajusta esa probabilidad antes de calcular qué procesos o vías están sobrerrepresentadas entre las sondas o genes que salieron diferencialmente metilados en un análisis previo.
 
 **Por qué lo elegí:** Lo usaré en el pipeline de metilación para mi proyecto de tesis de exposición a pesticidas y Parkinson.Es el paso que permite pasar de "esta sonda cambió" a "estas vías o procesos biológicos están involucrados", y hacerlo sin el sesgo del número de sondas por gen es clave para no reportar resultados poco confiables.
 
